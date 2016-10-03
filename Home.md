@@ -1,1 +1,1 @@
-**Structured Inference for Deep Kalman Filters**
+**Structured Inference for Nonlinear State Space Models**
